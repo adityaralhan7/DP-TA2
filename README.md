@@ -69,8 +69,3 @@ Open PowerShell in the project folder and run:
 - `src/app/observer` - status notification classes
 - `src/app/payment` - payment strategy classes
 - `src/app/order` - order model and processing logic
-
-## Notes
-
-- The file `report-template.txt` is intentionally excluded from the repository.
-- The application is fully Java-based and does not use any frontend framework.
